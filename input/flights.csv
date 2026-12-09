@@ -1,0 +1,12 @@
+departureAirport,arrivalAirport,departureCode,arrivalCode,departureCity,arrivalCity,departureCountry,arrivalCountry,airlineName,flightNumber,durationInHours
+Benito Juárez International,O'Hare International,MEX,ORD,Mexico City,Chicago,Mexico,USA,Aeroméxico,AM5161,3
+John F. Kennedy International,Hartsfield-Jackson Atlanta,JFK,ATL,New York,Atlanta,USA,USA,Delta Air Lines,DL3734,1.5
+John F. Kennedy International,Hartsfield-Jackson Atlanta,JFK,ATL,New York,Atlanta,USA,USA,American Airlines,AA7813,1.5
+Haneda,Incheon International,HND,ICN,Tokyo,Seoul,Japan,South Korea,All Nippon Airways,NH4003,3
+Copenhagen Airport,Charles de Gaulle,CPH,CDG,Copenhagen,Paris,Denmark,France,SAS Scandinavian,SK8133,3
+Hamad International,Bole International,DOH,ADD,Doha,Addis Ababa,Qatar,Ethiopia,Qatar Airways,QR4803,3
+Sydney Airport,Melbourne Airport,SYD,MEL,Sydney,Melbourne,Australia,Australia,Qantas,QF4285,1.5
+Leonardo da Vinci International,Frankfurt Airport,FCO,FRA,Rome,Frankfurt,Italy,Germany,Alitalia,AZ7452,3
+Bole International,Hamad International,ADD,DOH,Addis Ababa,Doha,Ethiopia,Qatar,Ethiopian Airlines,ET3606,3
+Adolfo Suárez Madrid–Barajas,Jorge Chávez International,MAD,LIM,Madrid,Lima,Spain,Peru,Iberia,IB5567,13
+Incheon International,Charles de Gaulle,ICN,CDG,Seoul,Paris,South Korea,France,Korean Air,KE6519,13

@@ -1,0 +1,185 @@
+NAPOMENA - OVAJ FAJL JE ZA STABLO KOJE JE KORISTILO flights.csv fajl
+
+C:\Users\Nikola\Desktop\projects\Nikola-Blagojevic-110124 (3)\bin>main.exe
+Unesite red stabla (min je 3): 5
+Unesite ime fajla za ucitavanje:
+flights.csv
+Unesite jednu od sljedecih opcija
+1: Ispisi Stablo
+2: Ukloni let
+3: Top k aerodroma po broju letova
+4: Pretraga odlaska i dolazaka za odabrani aerodrom
+5: Izadji
+1
+Ispis je ispisan u output.txt fajlu!
+----------------------------------------------output.txt (odzumirati da se vidi struktura ili koristiti VS Code)--------------------------------------------------------------------------------------------------------------
+                                                                                                                                                                                                                                        ([3.0])                                                                                                                                                                                                                                        
+                                                                                ([1.5][3.0][3.0])                                                                                                                                                                                                                       ([3.0][3.0][4.0][12.0])                                                                                                                                       
+             ([1.5][1.5])                                  ([1.5][3.0][3.0])                                   ([3.0][3.0])                             ([3.0][3.0])                               ([3.0][3.0])                             ([3.0][3.0])                                       ([3.0][3.0][3.0][3.0])                                                 ([4.0][4.0][11.0])                                                     ([13.0][15.0])                             
+([1.5][1.5]) ([1.5][1.5]) ([1.5][1.5])   ([1.5][1.5]) ([1.5][1.5][2.5]) ([3.0][3.0]) ([3.0][3.0])   ([3.0][3.0]) ([3.0][3.0]) ([3.0][3.0])   ([3.0][3.0]) ([3.0][3.0]) ([3.0][3.0])   ([3.0][3.0]) ([3.0][3.0]) ([3.0][3.0])   ([3.0][3.0]) ([3.0][3.0]) ([3.0][3.0])   ([3.0][3.0]) ([3.0][3.0]) ([3.0][3.0]) ([3.0][3.0]) ([3.0][3.0][3.0])   ([4.0][4.0]) ([4.0][4.0]) ([4.0][4.0][5.0][10.0]) ([11.0][12.0])   ([12.0][12.0][12.0][12.0]) ([13.0][13.0][13.0]) ([15.0][21.0][22.0]) 
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Unesite jednu od sljedecih opcija
+1: Ispisi Stablo
+2: Ukloni let
+3: Top k aerodroma po broju letova
+4: Pretraga odlaska i dolazaka za odabrani aerodrom
+5: Izadji
+3
+Unesite cijeli broj veci od 0 da biste vidjeli top k aerodroma po broju letova
+5
+Top 5 aerodroma sa najmanjim brojem letova:
+SYD MEL LIM CPT DEN
+Top 5 aerodroma sa najvecim brojem letova:
+CDG SIN ICN HND JFK
+Unesite jednu od sljedecih opcija
+1: Ispisi Stablo
+2: Ukloni let
+3: Top k aerodroma po broju letova
+4: Pretraga odlaska i dolazaka za odabrani aerodrom
+5: Izadji
+4
+Unesite kod aerodroma: CDG
+
+Odlasci sa aerodroma CDG (po duzini leta opadajuce):
+Air France -> AF6719 (Paris-Frankfurt) 3.00h
+Air France -> AF6606 (Paris-Frankfurt) 3.00h
+
+Dolazci na aerodrom CDG (po duzini leta opadajuce):
+Korean Air -> KE6519 (Seoul-Paris) 13.00h
+British Airways -> BA1785 (London-Paris) 4.00h
+British Airways -> BA1708 (London-Paris) 4.00h
+British Airways -> BA5112 (London-Paris) 4.00h
+KLM Royal Dutch Airlines -> KL3740 (Amsterdam-Paris) 3.00h
+Alitalia -> AZ7649 (Rome-Paris) 3.00h
+KLM Royal Dutch Airlines -> KL2024 (Amsterdam-Paris) 3.00h
+South African Airways -> SA7853 (Johannesburg-Paris) 3.00h
+KLM Royal Dutch Airlines -> KL6096 (Amsterdam-Paris) 3.00h
+Iberia -> IB8620 (Madrid-Paris) 3.00h
+South African Airways -> SA4674 (Johannesburg-Paris) 3.00h
+SAS Scandinavian -> SK9921 (Copenhagen-Paris) 3.00h
+Lufthansa -> LH8174 (Frankfurt-Paris) 3.00h
+SAS Scandinavian -> SK4469 (Copenhagen-Paris) 3.00h
+South African Airways -> SA4339 (Johannesburg-Paris) 3.00h
+South African Airways -> SA8434 (Johannesburg-Paris) 3.00h
+Lufthansa -> LH3045 (Frankfurt-Paris) 3.00h
+SAS Scandinavian -> SK8133 (Copenhagen-Paris) 3.00h
+
+Unesite jednu od sljedecih opcija
+1: Ispisi Stablo
+2: Ukloni let
+3: Top k aerodroma po broju letova
+4: Pretraga odlaska i dolazaka za odabrani aerodrom
+5: Izadji
+4
+Unesite kod aerodroma: SIN
+
+Odlasci sa aerodroma SIN (po duzini leta opadajuce):
+Singapore Airlines -> SQ4857 (Singapore-Vienna) 12.00h
+Singapore Airlines -> SQ4809 (Singapore-Rome) 12.00h
+Singapore Airlines -> SQ1094 (Singapore-Tokyo) 4.00h
+Singapore Airlines -> SQ3887 (Singapore-Beijing) 3.00h
+Singapore Airlines -> SQ4603 (Singapore-Beijing) 3.00h
+Singapore Airlines -> SQ5805 (Singapore-Beijing) 3.00h
+Singapore Airlines -> SQ2653 (Singapore-Beijing) 3.00h
+Singapore Airlines -> SQ5675 (Singapore-Beijing) 3.00h
+Singapore Airlines -> SQ9239 (Singapore-Beijing) 3.00h
+
+Dolazci na aerodrom SIN (po duzini leta opadajuce):
+Air New Zealand -> NZ1302 (Auckland-Singapore) 10.00h
+Thai Airways -> TG1457 (Bangkok-Singapore) 4.00h
+Cathay Pacific -> CX4721 (Hong Kong-Singapore) 3.00h
+Cathay Pacific -> CX5881 (Hong Kong-Singapore) 3.00h
+Cathay Pacific -> CX2556 (Hong Kong-Singapore) 3.00h
+Cathay Pacific -> CX8409 (Hong Kong-Singapore) 3.00h
+
+Unesite jednu od sljedecih opcija
+1: Ispisi Stablo
+2: Ukloni let
+3: Top k aerodroma po broju letova
+4: Pretraga odlaska i dolazaka za odabrani aerodrom
+5: Izadji
+4
+Unesite kod aerodroma: LAX
+
+Odlasci sa aerodroma LAX (po duzini leta opadajuce):
+Southwest Airlines -> WN2179 (Los Angeles-Cairo) 15.00h
+Southwest Airlines -> WN4295 (Los Angeles-Denver) 2.50h
+Southwest Airlines -> WN4981 (Los Angeles-San Francisco) 1.50h
+Southwest Airlines -> WN4746 (Los Angeles-San Francisco) 1.50h
+United Airlines -> UA5518 (Los Angeles-San Francisco) 1.50h
+Southwest Airlines -> WN3007 (Los Angeles-San Francisco) 1.50h
+Southwest Airlines -> WN2418 (Los Angeles-San Francisco) 1.50h
+United Airlines -> UA9759 (Los Angeles-San Francisco) 1.50h
+
+Dolazci na aerodrom LAX (po duzini leta opadajuce):
+Avianca -> AV3679 (Bogot├í-Los Angeles) 5.00h
+
+Unesite jednu od sljedecih opcija
+1: Ispisi Stablo
+2: Ukloni let
+3: Top k aerodroma po broju letova
+4: Pretraga odlaska i dolazaka za odabrani aerodrom
+5: Izadji
+4
+Unesite kod aerodroma: SYD
+
+Odlasci sa aerodroma SYD (po duzini leta opadajuce):
+Qantas -> QF4285 (Sydney-Melbourne) 1.50h
+
+Dolazci na aerodrom SYD (po duzini leta opadajuce):
+
+Unesite jednu od sljedecih opcija
+1: Ispisi Stablo
+2: Ukloni let
+3: Top k aerodroma po broju letova
+4: Pretraga odlaska i dolazaka za odabrani aerodrom
+5: Izadji
+2
+Unesite broj leta: QF4285
+Unesite jednu od sljedecih opcija
+1: Ispisi Stablo
+2: Ukloni let
+3: Top k aerodroma po broju letova
+4: Pretraga odlaska i dolazaka za odabrani aerodrom
+5: Izadji
+1
+Ispis je ispisan u output.txt fajlu!
+---------------------------------------------------------output.txt----------------------------------------------------------------------------------------------------------------------
+                                                                                                                                                                                                                                      ([3.0])                                                                                                                                                                                                                                       
+                                                                               ([1.5][3.0][3.0])                                                                                                                                                                                                                      ([3.0][3.0][4.0][12.0])                                                                                                                                       
+              ([1.5])                                   ([1.5][3.0][3.0])                                   ([3.0][3.0])                             ([3.0][3.0])                               ([3.0][3.0])                             ([3.0][3.0])                                       ([3.0][3.0][3.0][3.0])                                                 ([4.0][4.0][11.0])                                                     ([13.0][15.0])                             
+([1.5][1.5][1.5][1.5]) ([1.5][1.5])   ([1.5][1.5]) ([1.5][1.5][2.5]) ([3.0][3.0]) ([3.0][3.0])   ([3.0][3.0]) ([3.0][3.0]) ([3.0][3.0])   ([3.0][3.0]) ([3.0][3.0]) ([3.0][3.0])   ([3.0][3.0]) ([3.0][3.0]) ([3.0][3.0])   ([3.0][3.0]) ([3.0][3.0]) ([3.0][3.0])   ([3.0][3.0]) ([3.0][3.0]) ([3.0][3.0]) ([3.0][3.0]) ([3.0][3.0][3.0])   ([4.0][4.0]) ([4.0][4.0]) ([4.0][4.0][5.0][10.0]) ([11.0][12.0])   ([12.0][12.0][12.0][12.0]) ([13.0][13.0][13.0]) ([15.0][21.0][22.0]) 
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Unesite jednu od sljedecih opcija
+1: Ispisi Stablo
+2: Ukloni let
+3: Top k aerodroma po broju letova
+4: Pretraga odlaska i dolazaka za odabrani aerodrom
+5: Izadji
+3
+Unesite cijeli broj veci od 0 da biste vidjeli top k aerodroma po broju letova
+10
+Top 10 aerodroma sa najmanjim brojem letova:
+LIM CPT DEN YVR MIA ARN KUL DEL BOM CAI
+Top 10 aerodroma sa najvecim brojem letova:
+CDG SIN ICN HND JFK LAX JNB CPH HKG SFO
+Unesite jednu od sljedecih opcija
+1: Ispisi Stablo
+2: Ukloni let
+3: Top k aerodroma po broju letova
+4: Pretraga odlaska i dolazaka za odabrani aerodrom
+5: Izadji
+4
+Unesite kod aerodroma: SYD
+
+Odlasci sa aerodroma SYD (po duzini leta opadajuce):
+
+Dolazci na aerodrom SYD (po duzini leta opadajuce):
+
+Unesite jednu od sljedecih opcija
+1: Ispisi Stablo
+2: Ukloni let
+3: Top k aerodroma po broju letova
+4: Pretraga odlaska i dolazaka za odabrani aerodrom
+5: Izadji
+5

@@ -1,0 +1,95 @@
+departureAirport,arrivalAirport,departureCode,arrivalCode,departureCity,arrivalCity,departureCountry,arrivalCountry,airlineName,flightNumber,durationInHours
+Toronto Pearson,John F. Kennedy International,YYZ,JFK,Toronto,New York,Canada,USA,Air Canada,AC6622,15.4
+Charles de Gaulle,Vienna International,CDG,VIE,Paris,Vienna,France,Austria,Air France,AF7152,16.2
+O.R. Tambo International,Zurich Airport,JNB,ZRH,Johannesburg,Zurich,South Africa,Switzerland,South African Airways,SA1965,7.5
+O.R. Tambo International,Logan International,JNB,BOS,Johannesburg,Boston,South Africa,USA,South African Airways,SA7873,11.0
+Toronto Pearson,Arturo Merino Benítez International,YYZ,SCL,Toronto,Santiago,Canada,Chile,Air Canada,AC1711,3.4
+Copenhagen Airport,Charles de Gaulle,CPH,CDG,Copenhagen,Paris,Denmark,France,SAS Scandinavian,SK3298,13.2
+Auckland Airport,Sydney Airport,AKL,SYD,Auckland,Sydney,New Zealand,Australia,Air New Zealand,NZ7721,5.2
+Auckland Airport,Haneda,AKL,HND,Auckland,Tokyo,New Zealand,Japan,Air New Zealand,NZ5050,17.1
+Changi,Beijing Capital International,SIN,PEK,Singapore,Beijing,Singapore,China,Singapore Airlines,SQ3769,15.8
+Adolfo Suárez Madrid–Barajas,Charles de Gaulle,MAD,CDG,Madrid,Paris,Spain,France,Iberia,IB3752,14.6
+Toronto Pearson,Miami International,YYZ,MIA,Toronto,Miami,Canada,USA,Air Canada,AC2304,4.1
+Heathrow,Charles de Gaulle,LHR,CDG,London,Paris,UK,France,British Airways,BA4087,18.6
+Copenhagen Airport,Amsterdam Airport Schiphol,CPH,AMS,Copenhagen,Amsterdam,Denmark,Netherlands,SAS Scandinavian,SK6834,3.3
+Heathrow,Charles de Gaulle,LHR,CDG,London,Paris,UK,France,British Airways,BA3679,10.4
+Incheon International,Haneda,ICN,HND,Seoul,Tokyo,South Korea,Japan,Korean Air,KE3828,8.5
+Changi,Seattle-Tacoma International,SIN,SEA,Singapore,Seattle,Singapore,USA,Singapore Airlines,SQ9526,18.7
+Toronto Pearson,John F. Kennedy International,YYZ,JFK,Toronto,New York,Canada,USA,Air Canada,AC6946,4.9
+São Paulo/Guarulhos International,Ministro Pistarini International,GRU,EZE,São Paulo,Buenos Aires,Brazil,Argentina,LATAM Airlines,LA7284,17.8
+Hamad International,Bole International,DOH,ADD,Doha,Addis Ababa,Qatar,Ethiopia,Qatar Airways,QR2107,17.1
+Changi,Beijing Capital International,SIN,PEK,Singapore,Beijing,Singapore,China,Singapore Airlines,SQ8332,10.9
+El Dorado International,O'Hare International,BOG,ORD,Bogotá,Chicago,Colombia,USA,Avianca,AV4698,18.8
+Hamad International,Bole International,DOH,ADD,Doha,Addis Ababa,Qatar,Ethiopia,Qatar Airways,QR1576,12.3
+Adolfo Suárez Madrid–Barajas,Charles de Gaulle,MAD,CDG,Madrid,Paris,Spain,France,Iberia,IB7381,14.7
+El Dorado International,O'Hare International,BOG,ORD,Bogotá,Chicago,Colombia,USA,Avianca,AV9505,17.4
+Charles de Gaulle,Frankfurt Airport,CDG,FRA,Paris,Frankfurt,France,Germany,Air France,AF9045,2.5
+O.R. Tambo International,Charles de Gaulle,JNB,CDG,Johannesburg,Paris,South Africa,France,South African Airways,SA1075,5.8
+John F. Kennedy International,Miami International,JFK,MIA,New York,Miami,USA,USA,Delta Air Lines,DL7930,5.3
+Indira Gandhi International,Chhatrapati Shivaji International,DEL,BOM,Delhi,Mumbai,India,India,Air India,AI9969,5.1
+Los Angeles International,Seattle-Tacoma International,LAX,SEA,Los Angeles,Seattle,USA,USA,United Airlines,UA1658,15.5
+Incheon International,Haneda,ICN,HND,Seoul,Tokyo,South Korea,Japan,Korean Air,KE5983,17.5
+Los Angeles International,San Francisco International,LAX,SFO,Los Angeles,San Francisco,USA,USA,Southwest Airlines,WN5339,8.5
+Indira Gandhi International,Chhatrapati Shivaji International,DEL,BOM,Delhi,Mumbai,India,India,Air India,AI8875,8.1
+Adolfo Suárez Madrid–Barajas,Charles de Gaulle,MAD,CDG,Madrid,Paris,Spain,France,Iberia,IB4338,2.9
+Amsterdam Airport Schiphol,Zurich Airport,AMS,ZRH,Amsterdam,Zurich,Netherlands,Switzerland,KLM Royal Dutch Airlines,KL3301,15.4
+Los Angeles International,San Francisco International,LAX,SFO,Los Angeles,San Francisco,USA,USA,Southwest Airlines,WN2597,7.2
+Toronto Pearson,Hartsfield-Jackson Atlanta,YYZ,ATL,Toronto,Atlanta,Canada,USA,Air Canada,AC4014,16.6
+Bole International,El Dorado International,ADD,BOG,Addis Ababa,Bogotá,Ethiopia,Colombia,Ethiopian Airlines,ET3363,16.5
+Adolfo Suárez Madrid–Barajas,Charles de Gaulle,MAD,CDG,Madrid,Paris,Spain,France,Iberia,IB8996,3.6
+Suvarnabhumi,Changi,BKK,SIN,Bangkok,Singapore,Thailand,Singapore,Thai Airways,TG6258,16.9
+Toronto Pearson,John F. Kennedy International,YYZ,JFK,Toronto,New York,Canada,USA,Air Canada,AC7134,17.2
+Hamad International,Beijing Capital International,DOH,PEK,Doha,Beijing,Qatar,China,Qatar Airways,QR3188,3.8
+O.R. Tambo International,Charles de Gaulle,JNB,CDG,Johannesburg,Paris,South Africa,France,South African Airways,SA4782,16.8
+Copenhagen Airport,Charles de Gaulle,CPH,CDG,Copenhagen,Paris,Denmark,France,SAS Scandinavian,SK7366,8.6
+El Dorado International,O'Hare International,BOG,ORD,Bogotá,Chicago,Colombia,USA,Avianca,AV2213,5.5
+Bole International,Hamad International,ADD,DOH,Addis Ababa,Doha,Ethiopia,Qatar,Ethiopian Airlines,ET1969,11.8
+O.R. Tambo International,Charles de Gaulle,JNB,CDG,Johannesburg,Paris,South Africa,France,South African Airways,SA4782,3.5
+Suvarnabhumi,Changi,BKK,SIN,Bangkok,Singapore,Thailand,Singapore,Thai Airways,TG2389,16.3
+Haneda,Incheon International,HND,ICN,Tokyo,Seoul,Japan,South Korea,All Nippon Airways,NH2700,11.3
+Bole International,Changi,ADD,SIN,Addis Ababa,Singapore,Ethiopia,Singapore,Ethiopian Airlines,ET3948,6.3
+John F. Kennedy International,Hartsfield-Jackson Atlanta,JFK,ATL,New York,Atlanta,USA,USA,Delta Air Lines,DL4964,17.4
+Frankfurt Airport,Melbourne Airport,FRA,MEL,Frankfurt,Melbourne,Germany,Australia,Lufthansa,LH8191,11.9
+John F. Kennedy International,Denver International,JFK,DEN,New York,Denver,USA,USA,Delta Air Lines,DL5644,17.9
+Incheon International,Chhatrapati Shivaji International,ICN,BOM,Seoul,Mumbai,South Korea,India,Korean Air,KE2298,11.3
+John F. Kennedy International,Hartsfield-Jackson Atlanta,JFK,ATL,New York,Atlanta,USA,USA,American Airlines,AA7813,11.8
+Changi,Beijing Capital International,SIN,PEK,Singapore,Beijing,Singapore,China,Singapore Airlines,SQ4171,4.1
+São Paulo/Guarulhos International,Dallas/Fort Worth International,GRU,DFW,São Paulo,Dallas,Brazil,USA,LATAM Airlines,LA9122,14.7
+Leonardo da Vinci International,Charles de Gaulle,FCO,CDG,Rome,Paris,Italy,France,Alitalia,AZ4265,3.2
+Adolfo Suárez Madrid–Barajas,Charles de Gaulle,MAD,CDG,Madrid,Paris,Spain,France,Iberia,IB7753,18.8
+Sydney Airport,Melbourne Airport,SYD,MEL,Sydney,Melbourne,Australia,Australia,Qantas,QF2814,13.1
+Bole International,Changi,ADD,SIN,Addis Ababa,Singapore,Ethiopia,Singapore,Ethiopian Airlines,ET3948,2.9
+Copenhagen Airport,Dubai International,CPH,DXB,Copenhagen,Dubai,Denmark,UAE,SAS Scandinavian,SK7103,8.3
+Frankfurt Airport,Charles de Gaulle,FRA,CDG,Frankfurt,Paris,Germany,France,Lufthansa,LH8386,1.9
+Dubai International,Hamad International,DXB,DOH,Dubai,Doha,UAE,Qatar,Emirates,EK5821,14.9
+Changi,Beijing Capital International,SIN,PEK,Singapore,Beijing,Singapore,China,Singapore Airlines,SQ1972,9.1
+Adolfo Suárez Madrid–Barajas,Charles de Gaulle,MAD,CDG,Madrid,Paris,Spain,France,Iberia,IB8666,14.6
+Frankfurt Airport,Charles de Gaulle,FRA,CDG,Frankfurt,Paris,Germany,France,Lufthansa,LH8573,9.9
+John F. Kennedy International,Hartsfield-Jackson Atlanta,JFK,ATL,New York,Atlanta,USA,USA,Delta Air Lines,DL3421,8.9
+Dubai International,Bole International,DXB,ADD,Dubai,Addis Ababa,UAE,Ethiopia,Emirates,EK9505,6.8
+Copenhagen Airport,Charles de Gaulle,CPH,CDG,Copenhagen,Paris,Denmark,France,SAS Scandinavian,SK9394,5.9
+John F. Kennedy International,Hartsfield-Jackson Atlanta,JFK,ATL,New York,Atlanta,USA,USA,American Airlines,AA2638,4.9
+Indira Gandhi International,Dubai International,DEL,DXB,Delhi,Dubai,India,UAE,Air India,AI2803,2.7
+Charles de Gaulle,Vienna International,CDG,VIE,Paris,Vienna,France,Austria,Air France,AF4188,8.8
+Copenhagen Airport,Charles de Gaulle,CPH,CDG,Copenhagen,Paris,Denmark,France,SAS Scandinavian,SK2122,6.9
+Toronto Pearson,John F. Kennedy International,YYZ,JFK,Toronto,New York,Canada,USA,Air Canada,AC9578,2.5
+Dubai International,Munich Airport,DXB,MUC,Dubai,Munich,UAE,Germany,Emirates,EK1778,16.2
+Suvarnabhumi,Beijing Capital International,BKK,PEK,Bangkok,Beijing,Thailand,China,Thai Airways,TG1932,7.8
+O.R. Tambo International,Charles de Gaulle,JNB,CDG,Johannesburg,Paris,South Africa,France,South African Airways,SA2908,11.8
+Heathrow,Charles de Gaulle,LHR,CDG,London,Paris,UK,France,British Airways,BA7889,14.9
+São Paulo/Guarulhos International,Ministro Pistarini International,GRU,EZE,São Paulo,Buenos Aires,Brazil,Argentina,LATAM Airlines,LA8222,11.2
+Incheon International,Haneda,ICN,HND,Seoul,Tokyo,South Korea,Japan,Korean Air,KE3828,6.5
+São Paulo/Guarulhos International,Dallas/Fort Worth International,GRU,DFW,São Paulo,Dallas,Brazil,USA,LATAM Airlines,LA9122,18.9
+Dubai International,Hamad International,DXB,DOH,Dubai,Doha,UAE,Qatar,Emirates,EK5416,11.8
+Auckland Airport,Sydney Airport,AKL,SYD,Auckland,Sydney,New Zealand,Australia,Air New Zealand,NZ8247,7.8
+John F. Kennedy International,Miami International,JFK,MIA,New York,Miami,USA,USA,American Airlines,AA4087,6.8
+Suvarnabhumi,Changi,BKK,SIN,Bangkok,Singapore,Thailand,Singapore,Thai Airways,TG9377,12.1
+Amsterdam Airport Schiphol,Charles de Gaulle,AMS,CDG,Amsterdam,Paris,Netherlands,France,KLM Royal Dutch Airlines,KL2728,2.9
+Los Angeles International,San Francisco International,LAX,SFO,Los Angeles,San Francisco,USA,USA,Southwest Airlines,WN1641,1.4
+John F. Kennedy International,Hartsfield-Jackson Atlanta,JFK,ATL,New York,Atlanta,USA,USA,American Airlines,AA6633,9.6
+Suvarnabhumi,Hong Kong International,BKK,HKG,Bangkok,Hong Kong,Thailand,China,Thai Airways,TG1620,7.2
+Toronto Pearson,Hartsfield-Jackson Atlanta,YYZ,ATL,Toronto,Atlanta,Canada,USA,Air Canada,AC7028,15.6
+Charles de Gaulle,Munich Airport,CDG,MUC,Paris,Munich,France,Germany,Air France,AF6128,2.6
+Leonardo da Vinci International,Charles de Gaulle,FCO,CDG,Rome,Paris,Italy,France,Alitalia,AZ7903,4.9
+Incheon International,Haneda,ICN,HND,Seoul,Tokyo,South Korea,Japan,Korean Air,KE6940,1.3
+
